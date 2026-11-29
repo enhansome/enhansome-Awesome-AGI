@@ -15,11 +15,11 @@
             "id": 616751895,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:23:13Z",
-            "open_issues": 87,
+            "last_commit": "2026-11-29T01:22:32Z",
+            "open_issues": 93,
             "owner": "EmbraceAGI",
             "repo": "awesome-chatgpt-zh",
-            "stars": 11886,
+            "stars": 11889,
             "topics": [
               "agi",
               "ai",
@@ -60,7 +60,7 @@
             "open_issues": 35,
             "owner": "MoonshotAI",
             "repo": "Kimi-K3",
-            "stars": 9141,
+            "stars": 9145,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -81,7 +81,7 @@
             "open_issues": 9,
             "owner": "QwenLM",
             "repo": "Qwen3.8",
-            "stars": 4485,
+            "stars": 4489,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -98,11 +98,11 @@
             "id": 937253475,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-28T17:29:01Z",
-            "open_issues": 16531,
+            "last_commit": "2026-11-29T10:21:09Z",
+            "open_issues": 16133,
             "owner": "anthropics",
             "repo": "claude-code",
-            "stars": 157389,
+            "stars": 157496,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -119,11 +119,11 @@
             "id": 965415649,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:14:08Z",
-            "open_issues": 28923,
+            "last_commit": "2026-11-29T17:52:59Z",
+            "open_issues": 28916,
             "owner": "openai",
             "repo": "codex",
-            "stars": 136700,
+            "stars": 136782,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -141,10 +141,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T16:22:41Z",
-            "open_issues": 226,
+            "open_issues": 235,
             "owner": "openai",
             "repo": "codex-security",
-            "stars": 14453,
+            "stars": 14478,
             "topics": [
               "ai-security",
               "application-security",
@@ -181,7 +181,7 @@
             "open_issues": 0,
             "owner": "deepseek-ai",
             "repo": "deepseek-harness",
-            "stars": 288373,
+            "stars": 288745,
             "topics": [
               "ai-agents",
               "cordis",
@@ -203,11 +203,11 @@
             "id": 1333175049,
             "language": "JavaScript",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-28T19:52:29Z",
-            "open_issues": 435,
+            "last_commit": "2026-11-29T19:47:03Z",
+            "open_issues": 405,
             "owner": "awesome-dsh-plugin",
             "repo": "awesome-dsh-plugin",
-            "stars": 25827,
+            "stars": 25869,
             "topics": [
               "awesome",
               "awesome-list",
@@ -234,7 +234,7 @@
             "open_issues": 0,
             "owner": "xai-org",
             "repo": "grok-build",
-            "stars": 27911,
+            "stars": 27945,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -251,11 +251,11 @@
             "id": 771302083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T12:02:33Z",
-            "open_issues": 1254,
+            "last_commit": "2026-11-29T19:39:59Z",
+            "open_issues": 1265,
             "owner": "OpenHands",
             "repo": "OpenHands",
-            "stars": 94496,
+            "stars": 94557,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -282,11 +282,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:52:53Z",
-            "open_issues": 54944,
+            "last_commit": "2026-11-29T20:13:31Z",
+            "open_issues": 54583,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 266733,
+            "stars": 266989,
             "topics": [
               "ai",
               "ai-agent",
@@ -317,11 +317,11 @@
             "id": 1103012935,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:53:19Z",
-            "open_issues": 9464,
+            "last_commit": "2026-11-29T20:24:39Z",
+            "open_issues": 9593,
             "owner": "openclaw",
             "repo": "openclaw",
-            "stars": 395370,
+            "stars": 395436,
             "topics": [
               "ai",
               "assistant",
@@ -350,7 +350,7 @@
             "open_issues": 448,
             "owner": "andrewyng",
             "repo": "openworker",
-            "stars": 19647,
+            "stars": 19669,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -368,10 +368,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-01-21T10:12:33Z",
-            "open_issues": 169,
+            "open_issues": 168,
             "owner": "FoundationAgents",
             "repo": "MetaGPT",
-            "stars": 71506,
+            "stars": 71520,
             "topics": [
               "agent",
               "gpt",
@@ -395,10 +395,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-02T08:38:21Z",
-            "open_issues": 463,
+            "open_issues": 464,
             "owner": "FoundationAgents",
             "repo": "OpenManus",
-            "stars": 59049,
+            "stars": 59058,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -419,7 +419,7 @@
             "open_issues": 119,
             "owner": "truefoundry",
             "repo": "trueforge",
-            "stars": 6653,
+            "stars": 6655,
             "topics": [
               "agent",
               "agentic-ai",
@@ -444,10 +444,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-28T17:58:20Z",
-            "open_issues": 137,
+            "open_issues": 143,
             "owner": "kvcache-ai",
             "repo": "AgentENV",
-            "stars": 3795,
+            "stars": 3798,
             "topics": []
           },
           "first_seen": "2026-08-30T16:36:46.601Z"
@@ -468,7 +468,7 @@
             "open_issues": 8,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 827,
+            "stars": 828,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -512,11 +512,11 @@
             "id": 614765452,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T19:55:07Z",
-            "open_issues": 784,
+            "last_commit": "2026-11-29T20:15:38Z",
+            "open_issues": 797,
             "owner": "Significant-Gravitas",
             "repo": "AutoGPT",
-            "stars": 188204,
+            "stars": 188227,
             "topics": [
               "agentic-ai",
               "agents",
@@ -549,7 +549,7 @@
             "open_issues": 219,
             "owner": "reworkd",
             "repo": "AgentGPT",
-            "stars": 36268,
+            "stars": 36272,
             "topics": [
               "agent",
               "agentgpt",
@@ -583,10 +583,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-01-21T10:12:33Z",
-            "open_issues": 169,
+            "open_issues": 168,
             "owner": "FoundationAgents",
             "repo": "MetaGPT",
-            "stars": 71506,
+            "stars": 71520,
             "topics": [
               "agent",
               "gpt",
@@ -613,7 +613,7 @@
             "open_issues": 375,
             "owner": "Vision-CAIR",
             "repo": "MiniGPT-4",
-            "stars": 25550,
+            "stars": 25551,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -631,10 +631,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-07-29T13:44:13Z",
-            "open_issues": 4348,
+            "open_issues": 4358,
             "owner": "microsoft",
             "repo": "JARVIS",
-            "stars": 25797,
+            "stars": 25809,
             "topics": [
               "deep-learning",
               "platform",
@@ -659,7 +659,7 @@
             "open_issues": 31,
             "owner": "yoheinakajima",
             "repo": "babyagi",
-            "stars": 22361,
+            "stars": 22363,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -680,7 +680,7 @@
             "open_issues": 271,
             "owner": "TransformerOptimus",
             "repo": "SuperAGI",
-            "stars": 17757,
+            "stars": 17756,
             "topics": [
               "agents",
               "agi",
@@ -713,11 +713,11 @@
             "id": 774497032,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:22:58Z",
-            "open_issues": 149,
+            "last_commit": "2026-11-29T18:40:53Z",
+            "open_issues": 151,
             "owner": "MervinPraison",
             "repo": "PraisonAI",
-            "stars": 9593,
+            "stars": 9761,
             "topics": [
               "agents",
               "ai",
@@ -758,7 +758,7 @@
             "open_issues": 90,
             "owner": "smol-ai",
             "repo": "developer",
-            "stars": 12165,
+            "stars": 12163,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -848,7 +848,7 @@
             "open_issues": 10,
             "owner": "agiresearch",
             "repo": "OpenAGI",
-            "stars": 2292,
+            "stars": 2291,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -1010,7 +1010,7 @@
             "open_issues": 33,
             "owner": "IntelligenzaArtificiale",
             "repo": "Free-Auto-GPT",
-            "stars": 2524,
+            "stars": 2523,
             "topics": [
               "ai",
               "auto-gpt",
@@ -1049,7 +1049,7 @@
             "open_issues": 47,
             "owner": "opencog",
             "repo": "opencog",
-            "stars": 2485,
+            "stars": 2486,
             "topics": [
               "agi",
               "learning",
@@ -1109,7 +1109,7 @@
             "open_issues": 192,
             "owner": "enricoros",
             "repo": "big-AGI",
-            "stars": 7166,
+            "stars": 7167,
             "topics": [
               "agi",
               "ai-agents",
@@ -1219,7 +1219,7 @@
             "open_issues": 52,
             "owner": "Agent-Field",
             "repo": "agentfield",
-            "stars": 2670,
+            "stars": 2674,
             "topics": [
               "agent",
               "agent-auth",
@@ -1257,11 +1257,11 @@
             "id": 951115072,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T16:21:21Z",
-            "open_issues": 1667,
+            "last_commit": "2026-11-29T19:32:46Z",
+            "open_issues": 1685,
             "owner": "maximhq",
             "repo": "bifrost",
-            "stars": 10092,
+            "stars": 10106,
             "topics": [
               "agent-gateway",
               "ai-gateway",
@@ -1309,7 +1309,7 @@
             "open_issues": 148,
             "owner": "joonspk-research",
             "repo": "generative_agents",
-            "stars": 22433,
+            "stars": 22436,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -1330,7 +1330,7 @@
             "open_issues": 80,
             "owner": "a16z-infra",
             "repo": "ai-town",
-            "stars": 10874,
+            "stars": 10881,
             "topics": []
           },
           "first_seen": "2026-08-28T22:14:19.570Z"
@@ -1351,7 +1351,7 @@
             "open_issues": 70,
             "owner": "AntonOsika",
             "repo": "gpt-engineer",
-            "stars": 54932,
+            "stars": 54934,
             "topics": [
               "ai",
               "autonomous-agent",
@@ -1380,10 +1380,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-01-21T10:12:33Z",
-            "open_issues": 169,
+            "open_issues": 168,
             "owner": "FoundationAgents",
             "repo": "MetaGPT",
-            "stars": 71506,
+            "stars": 71520,
             "topics": [
               "agent",
               "gpt",
@@ -1407,10 +1407,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T18:34:39Z",
-            "open_issues": 33,
+            "open_issues": 38,
             "owner": "assafelovic",
             "repo": "gpt-researcher",
-            "stars": 30970,
+            "stars": 30986,
             "topics": [
               "agent",
               "ai",
@@ -1460,11 +1460,11 @@
             "id": 605673387,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T14:44:54Z",
-            "open_issues": 134,
+            "last_commit": "2026-11-29T12:32:31Z",
+            "open_issues": 138,
             "owner": "labring",
             "repo": "FastGPT",
-            "stars": 30118,
+            "stars": 30121,
             "topics": [
               "agent",
               "claude",
@@ -1496,7 +1496,7 @@
             "open_issues": 1179,
             "owner": "microsoft",
             "repo": "autogen",
-            "stars": 61966,
+            "stars": 61970,
             "topics": [
               "agentic",
               "agentic-agi",
@@ -1565,7 +1565,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:55:15.735Z",
+    "last_updated": "2026-11-29T20:25:05.431Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AGI frameworks, software and resources",
